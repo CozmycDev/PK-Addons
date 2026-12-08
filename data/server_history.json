@@ -1,31 +1,19 @@
 {
   "MegaCraft": [
     {
-      "time": 1796558182408,
-      "players": 6
-    },
-    {
-      "time": 1796586731480,
-      "players": 25
-    },
-    {
       "time": 1796607648590,
       "players": 5
     },
     {
       "time": 1796639468954,
       "players": 1
+    },
+    {
+      "time": 1796688142973,
+      "players": 4
     }
   ],
   "ElementalMC": [
-    {
-      "time": 1796558182408,
-      "players": 1
-    },
-    {
-      "time": 1796586731480,
-      "players": 1
-    },
     {
       "time": 1796607648590,
       "players": 0
@@ -33,6 +21,10 @@
     {
       "time": 1796639468954,
       "players": 1
+    },
+    {
+      "time": 1796688142973,
+      "players": 0
     }
   ],
   "Benders Destiny": [
@@ -363,31 +355,19 @@
   ],
   "SnickerzCraft": [
     {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 0
-    },
-    {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
       "players": 0
+    },
+    {
+      "time": 1796688142973,
+      "players": 0
     }
   ],
   "Avatarverse": [
-    {
-      "time": 1796558182408,
-      "players": 8
-    },
-    {
-      "time": 1796586731480,
-      "players": 43
-    },
     {
       "time": 1796607648590,
       "players": 29
@@ -395,41 +375,37 @@
     {
       "time": 1796639468954,
       "players": 2
+    },
+    {
+      "time": 1796688142973,
+      "players": 30
     }
   ],
   "Four Nations": [
-    {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 0
-    },
     {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
+      "players": 0
+    },
+    {
+      "time": 1796688142973,
       "players": 0
     }
   ],
   "EtherealCraft": [
     {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 0
-    },
-    {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
+      "players": 0
+    },
+    {
+      "time": 1796688142973,
       "players": 0
     }
   ],
@@ -761,37 +737,29 @@
   ],
   "BendersMC": [
     {
-      "time": 1796558182408,
-      "players": 301
-    },
-    {
-      "time": 1796586731480,
-      "players": 409
-    },
-    {
       "time": 1796607648590,
       "players": 319
     },
     {
       "time": 1796639468954,
       "players": 251
+    },
+    {
+      "time": 1796688142973,
+      "players": 298
     }
   ],
   "CraftLords": [
-    {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 0
-    },
     {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
+      "players": 0
+    },
+    {
+      "time": 1796688142973,
       "players": 0
     }
   ],
@@ -1449,31 +1417,19 @@
   ],
   "StarWorksMC": [
     {
-      "time": 1796558182408,
-      "players": 14
-    },
-    {
-      "time": 1796586731480,
-      "players": 6
-    },
-    {
       "time": 1796607648590,
       "players": 1
     },
     {
       "time": 1796639468954,
       "players": 5
+    },
+    {
+      "time": 1796688142973,
+      "players": 9
     }
   ],
   "SkyMata.Games": [
-    {
-      "time": 1796558182408,
-      "players": 10
-    },
-    {
-      "time": 1796586731480,
-      "players": 17
-    },
     {
       "time": 1796607648590,
       "players": 22
@@ -1481,23 +1437,23 @@
     {
       "time": 1796639468954,
       "players": 9
+    },
+    {
+      "time": 1796688142973,
+      "players": 20
     }
   ],
   "DoodCraft": [
-    {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 0
-    },
     {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
+      "players": 0
+    },
+    {
+      "time": 1796688142973,
       "players": 0
     }
   ],
@@ -1829,73 +1785,57 @@
   ],
   "United Elements SMP": [
     {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 0
-    },
-    {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
+      "players": 0
+    },
+    {
+      "time": 1796688142973,
       "players": 0
     }
   ],
   "The Last Block Bender": [
     {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 0
-    },
-    {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
+      "players": 0
+    },
+    {
+      "time": 1796688142973,
       "players": 0
     }
   ],
   "BendingMC": [
     {
-      "time": 1796558182408,
-      "players": 1
-    },
-    {
-      "time": 1796586731480,
-      "players": 2
-    },
-    {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
+      "players": 0
+    },
+    {
+      "time": 1796688142973,
       "players": 0
     }
   ],
   "Bending Haven": [
     {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 0
-    },
-    {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
+      "players": 0
+    },
+    {
+      "time": 1796688142973,
       "players": 0
     }
   ],
@@ -2553,37 +2493,29 @@
   ],
   "OtherlandMc": [
     {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 0
-    },
-    {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
+      "players": 0
+    },
+    {
+      "time": 1796688142973,
       "players": 0
     }
   ],
   "KorraMC": [
     {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 0
-    },
-    {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
+      "players": 0
+    },
+    {
+      "time": 1796688142973,
       "players": 0
     }
   ],
@@ -2915,85 +2847,61 @@
   ],
   "Bendcraft": [
     {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 0
-    },
-    {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
+      "players": 0
+    },
+    {
+      "time": 1796688142973,
       "players": 0
     }
   ],
   "ElementCraft": [
     {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 0
-    },
-    {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
+      "players": 0
+    },
+    {
+      "time": 1796688142973,
       "players": 0
     }
   ],
   "Avatach": [
     {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 0
-    },
-    {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
+      "players": 0
+    },
+    {
+      "time": 1796688142973,
       "players": 0
     }
   ],
   "AvatarMC": [
     {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 1
-    },
-    {
       "time": 1796607648590,
       "players": 1
     },
     {
       "time": 1796639468954,
       "players": 1
+    },
+    {
+      "time": 1796688142973,
+      "players": 1
     }
   ],
   "\u0410\u0432\u0430\u0442\u0430\u0440\u0443\u0441": [
-    {
-      "time": 1796558182408,
-      "players": 11
-    },
-    {
-      "time": 1796586731480,
-      "players": 2
-    },
     {
       "time": 1796607648590,
       "players": 0
@@ -3001,53 +2909,41 @@
     {
       "time": 1796639468954,
       "players": 3
+    },
+    {
+      "time": 1796688142973,
+      "players": 2
     }
   ],
   "GenjiWorld": [
-    {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 0
-    },
     {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
+      "players": 0
+    },
+    {
+      "time": 1796688142973,
       "players": 0
     }
   ],
   "Padbenders": [
     {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 0
-    },
-    {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
       "players": 0
+    },
+    {
+      "time": 1796688142973,
+      "players": 0
     }
   ],
   "_total": [
-    {
-      "time": 1796558182408,
-      "players": 352
-    },
-    {
-      "time": 1796586731480,
-      "players": 506
-    },
     {
       "time": 1796607648590,
       "players": 377
@@ -3055,77 +2951,65 @@
     {
       "time": 1796639468954,
       "players": 273
+    },
+    {
+      "time": 1796688142973,
+      "players": 364
     }
   ],
   "Avatar IL": [
-    {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 0
-    },
     {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
+      "players": 0
+    },
+    {
+      "time": 1796688142973,
       "players": 0
     }
   ],
   "Avatar Stories": [
     {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 0
-    },
-    {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
+      "players": 0
+    },
+    {
+      "time": 1796688142973,
       "players": 0
     }
   ],
   "Elementrix": [
     {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 0
-    },
-    {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
+      "players": 0
+    },
+    {
+      "time": 1796688142973,
       "players": 0
     }
   ],
   "Element Royale": [
     {
-      "time": 1796558182408,
-      "players": 0
-    },
-    {
-      "time": 1796586731480,
-      "players": 0
-    },
-    {
       "time": 1796607648590,
       "players": 0
     },
     {
       "time": 1796639468954,
+      "players": 0
+    },
+    {
+      "time": 1796688142973,
       "players": 0
     }
   ]
