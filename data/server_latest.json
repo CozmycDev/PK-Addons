@@ -1,15 +1,15 @@
 {
   "MegaCraft": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": true,
-    "players": 7,
+    "players": 2,
     "playernames": [],
     "max": 300,
     "version": "1.8.x-26.x",
     "motd": "The Mega Craft Network  |   Hello there! BENDING     \u2582\u2585\u2582      SURVIVAL     \u2582\u2585\u2582      ARENAS"
   },
   "AvatarMC": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": true,
     "players": 0,
     "playernames": [],
@@ -18,24 +18,27 @@
     "motd": "             \u1d00\u1d20\u1d00\u1d1b\u1d00\u0280\u1d0d\u1d04.\u1d18\u029f | 1.21.4+   \ud83c\udf0a \u1d21\u1d0f\u1d05\u1d00 | \ud83e\udea8 \u1d22\u026a\u1d07\u1d0d\u026a\u1d00 | \ud83d\udd25 \u1d0f\u0262\u026a\u1d07\u0274 | \ud83d\udca8 \u1d18\u1d0f\u1d21\u026a\u1d07\u1d1b\u0280\u1d22\u1d07"
   },
   "ElementalMC": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": true,
-    "players": 7,
+    "players": 10,
     "playernames": [
-      "Bikan4163",
-      "farstawi49",
-      "Hamik2012",
-      "Kekax2002",
-      "Lashom2001",
+      "Bihilik2013",
+      "Dreenral__57",
+      "J4roj080",
+      "Lojam2010",
+      "mors2000",
+      "Nusin2007",
       "reves__",
-      "Toonkafa826"
+      "xalyalal__",
+      "Zobaz3021",
+      "_salhako_"
     ],
     "max": 100,
     "version": "Velocity-CTD 1.21.9-26.4.1",
-    "motd": "[26.1+] [BEDROCK] ElementalMC [.gg/elementalmc]                  \u0299\u1d07\u0274\u1d05 \u1d1b\u029c\u1d07 \u1d07\u029f\u1d07\u1d0d\u1d07\u0274\u1d1bs"
+    "motd": "[26.1+] [BEDROCK] ElementalMC [.gg/elementalmc]                    \u028f\u1d00\u1d22\u1d00\u0274\u1d00\u1d0b\u026a \u1d0f\u0274 \u1d1b\u1d0f\u1d18"
   },
   "SnickerzCraft": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": true,
     "players": 0,
     "playernames": [],
@@ -44,7 +47,7 @@
     "motd": "A Minecraft Server"
   },
   "Avatarverse": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": true,
     "players": 11,
     "playernames": [],
@@ -53,7 +56,7 @@
     "motd": "      \u2742   The Avatarverse welcomes you...  \u2742     \u6c34     RPG    \u571f    Bending    \u706b    Nations    \u6c14 "
   },
   "Four Nations": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": true,
     "players": 0,
     "playernames": [],
@@ -62,7 +65,7 @@
     "motd": "      Four Nations 2.0 - An Avatar Server  Professions \u2022 Bending \u2022 Builds \u2022 Custom Mobs &amp; Items"
   },
   "EtherealCraft": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": true,
     "players": 0,
     "playernames": [],
@@ -71,16 +74,16 @@
     "motd": "     ----[--- EtherealCraft [26.2] ---]----                   \u262f Master the Four Elements \u262f"
   },
   "BendersMC": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": true,
-    "players": 245,
+    "players": 224,
     "playernames": [],
     "max": 1200,
     "version": "Velocity-CTD 1.21-26.4",
     "motd": "             NEW BENDING IS LIVE           \u029c\u1d1b\u1d1b\u1d18\ua731://\u1d05\u026a\ua731\u1d04\u1d0f\u0280\u1d05.\u0262\u0262/\u0299\u1d07\u0274\u1d05\u1d07\u0280\ua731\u1d0d\u1d04"
   },
   "CraftLords": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": true,
     "players": 0,
     "playernames": [],
@@ -89,37 +92,37 @@
     "motd": "        ---------&lt; Craftlords &gt;---------      Vampires &gt;&gt; Werewolves &gt;&gt; Magic &gt;&gt; Slimefun Hover: #- |- #  ------------------------------ #  VERSION &gt;&gt; 1.19 #  ONLINE &gt;&gt; 0/300 #  WEBSITE &gt;&gt; www.craftlords.com #  DISCORD &gt;&gt; www.discord.gg/DjaQNFA   #  ------------------------------"
   },
   "StarWorksMC": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": true,
-    "players": 12,
+    "players": 4,
     "playernames": [],
     "max": 10000,
     "version": "1.7.x-26.x",
-    "motd": "               \u272f    StarWorksMC    \u272f              Too fancy \u279d \u279d Join Now!"
+    "motd": "               \u272f    StarWorksMC    \u272f           Really fancy \u279d \u279d Join Now!"
   },
   "SkyMata.Games": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": true,
-    "players": 13,
+    "players": 10,
     "playernames": [],
     "max": 1000,
     "version": "1.7.2-26.3",
     "motd": "discord.gg/skymata  Christmas is Here in SkyMata"
   },
   "DoodCraft": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": false,
     "players": 0,
     "playernames": []
   },
   "United Elements SMP": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": false,
     "players": 0,
     "playernames": []
   },
   "The Last Block Bender": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": true,
     "players": 0,
     "playernames": [],
@@ -128,7 +131,7 @@
     "motd": "               THE LAST BLOCKBENDER             \u2605 Survival Refresh Live! \u2605"
   },
   "BendingMC": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": true,
     "players": 0,
     "playernames": [],
@@ -137,49 +140,52 @@
     "motd": "BendingMC - [ 1.21.11] BENDING \u25aa TOWNY \u25aa ARENA"
   },
   "Bending Haven": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": false,
     "players": 0,
     "playernames": []
   },
   "OtherlandMc": {
-    "time": 1798163382792,
-    "online": false,
+    "time": 1798187335812,
+    "online": true,
     "players": 0,
-    "playernames": []
+    "playernames": [],
+    "max": 50,
+    "version": "1.7.2-26.2",
+    "motd": "            Otherlandmc [\u1d0a\u1d07&amp;\u0299\u1d07]  \u1d0d\u1d00s\u1d1b\u1d07\u0280 \u1d1b\u029c\u1d07 \u1d07\u029f\u1d07\u1d0d\u1d07\u0274\u1d1bs | \u1d1c\u1d18\u1d05\u1d00\u1d1b\u1d07\u1d05 \u1d21\u1d0f\u0280\u029f\u1d05 "
   },
   "Bendcraft": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": false,
     "players": 0,
     "playernames": []
   },
   "ElementCraft": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": false,
     "players": 0,
     "playernames": []
   },
   "Avatach": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": false,
     "players": 0,
     "playernames": []
   },
   "\u0410\u0432\u0430\u0442\u0430\u0440\u0443\u0441": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": false,
     "players": 0,
     "playernames": []
   },
   "GenjiWorld": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": false,
     "players": 0,
     "playernames": []
   },
   "Padbenders": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": true,
     "players": 0,
     "playernames": [],
@@ -188,37 +194,37 @@
     "motd": "Server not found. powered by exaroton.com"
   },
   "Avatar IL": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": false,
     "players": 0,
     "playernames": []
   },
   "Avatar Stories": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": false,
     "players": 0,
     "playernames": []
   },
   "Elementrix": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": false,
     "players": 0,
     "playernames": []
   },
   "KorraMC": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": false,
     "players": 0,
     "playernames": []
   },
   "Element Royale": {
-    "time": 1798163382792,
+    "time": 1798187335812,
     "online": false,
     "players": 0,
     "playernames": []
   },
   "_total": {
-    "time": 1798163382792,
-    "players": 295
+    "time": 1798187335812,
+    "players": 261
   }
 }
