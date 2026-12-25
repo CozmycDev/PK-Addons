@@ -10,7 +10,8 @@
         "min_mc_version": "1.16.5",
         "max_mc_version": "1.20.4",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "ProjectAddons",
@@ -23,7 +24,8 @@
         "min_mc_version": "1.20.5",
         "max_mc_version": "1.21.1",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "JedCore",
@@ -36,7 +38,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "JedCore",
@@ -49,7 +52,8 @@
         "min_mc_version": "1.20.2",
         "max_mc_version": "1.21.1",
         "min_pk_version": "1.11.1",
-        "max_pk_version": "1.12.0"
+        "max_pk_version": "1.12.0",
+        "abilities": []
     },
     {
         "name": "Guidance",
@@ -62,7 +66,8 @@
         "min_mc_version": "1.16.5",
         "max_mc_version": "1.21.1",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "BloodShock",
@@ -75,7 +80,8 @@
         "min_mc_version": "1.16.5",
         "max_mc_version": "1.21.1",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "SandSpout",
@@ -88,7 +94,8 @@
         "min_mc_version": "1.16.5",
         "max_mc_version": "1.21.1",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "Sprout",
@@ -101,7 +108,8 @@
         "min_mc_version": "1.16.5",
         "max_mc_version": "1.21.1",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "Hyperion",
@@ -114,7 +122,8 @@
         "min_mc_version": "1.20.6",
         "max_mc_version": "1.21.1",
         "min_pk_version": "1.10.2",
-        "max_pk_version": "1.12.0-BETA"
+        "max_pk_version": "1.12.0-BETA",
+        "abilities": []
     },
     {
         "name": "Realistic Paralyze",
@@ -127,7 +136,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "ProBending",
@@ -140,7 +150,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "ProjectKorraRPG",
@@ -153,7 +164,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "Spirits",
@@ -166,7 +178,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "Spirits Remastered",
@@ -179,7 +192,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "Spirits",
@@ -192,7 +206,8 @@
         "min_mc_version": "",
         "max_mc_version": "1.20.4",
         "min_pk_version": "1.11.2",
-        "max_pk_version": "1.12.0-BETA"
+        "max_pk_version": "1.12.0-BETA",
+        "abilities": []
     },
     {
         "name": "ProjectCosmos",
@@ -205,8 +220,9 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
-    },   
+        "max_pk_version": "",
+        "abilities": []
+    },
     {
         "name": "WaterBlock",
         "author": "DreamerrBoy",
@@ -218,7 +234,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "ElectroBola",
@@ -231,7 +248,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "Hackathon Pack",
@@ -244,7 +262,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "BanBlaze",
@@ -257,7 +276,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "Earth Tether",
@@ -270,7 +290,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "Respiration",
@@ -283,7 +304,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "Hackathon Pack",
@@ -296,7 +318,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "BendingMobs",
@@ -309,7 +332,8 @@
         "min_mc_version": "1.16.5",
         "max_mc_version": "1.20.4",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "IceSkates",
@@ -322,7 +346,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "ProjectKorraSpirits",
@@ -335,7 +360,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "AmberPack",
@@ -348,7 +374,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "VoidAbilities",
@@ -361,7 +388,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "Spooky",
@@ -374,7 +402,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "ProjectCoco",
@@ -387,7 +416,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "HealingSpores",
@@ -400,7 +430,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "ArclightInteractionFix",
@@ -413,7 +444,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "MetalDetector",
@@ -426,7 +458,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "JadePack",
@@ -439,7 +472,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "VoidAbilities",
@@ -452,7 +486,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "skript-pk",
@@ -465,7 +500,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "CollisionUtility",
@@ -478,7 +514,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "ProjectKorraScrolls",
@@ -491,7 +528,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "Cloudy",
@@ -504,7 +542,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "HealingColds",
@@ -517,7 +556,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "DustDevil",
@@ -530,7 +570,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "Vacuum",
@@ -543,7 +584,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "AlmostEnoughAbilities",
@@ -556,7 +598,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "TTTHackathon-Kaketuz",
@@ -569,7 +612,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "AirCurrent",
@@ -582,7 +626,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "WallDash",
@@ -595,7 +640,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "DashPack",
@@ -608,7 +654,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "DripstoneDrive",
@@ -621,7 +668,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "WaterRing",
@@ -634,7 +682,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "Fireproof",
@@ -647,7 +696,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "VineManipulation",
@@ -660,7 +710,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "SonicBoom",
@@ -673,7 +724,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "Villages",
@@ -686,7 +738,8 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "LumosBends",
@@ -699,7 +752,8 @@
         "min_mc_version": "1.20.5",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     },
     {
         "name": "KorraContexts",
@@ -712,6 +766,7 @@
         "min_mc_version": "",
         "max_mc_version": "",
         "min_pk_version": "",
-        "max_pk_version": ""
+        "max_pk_version": "",
+        "abilities": []
     }
 ]

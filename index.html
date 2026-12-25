@@ -60,8 +60,8 @@ select.theme-select option { color:#000; background:#fff; }
     <a class="navbar-brand" href="index.html"><img src="https://raw.githubusercontent.com/CozmycDev/PK-Addons/refs/heads/main/icon.png" alt="PK-Addons" class="nav-logo"></a>
     <div class="d-flex" id="navbarNav">
       <ul class="navbar-nav me-auto d-flex flex-row">
-        <li class="nav-item"><a class="nav-link active" href="index.html">Addons</a><span class="badge bg-danger ms-1 small-badge">NEW!</span>&nbsp;&nbsp;&nbsp;&nbsp;</li>
-        <li class="nav-item"><a class="nav-link" aria-current="page" href="servers.html">Servers</a><span class="badge bg-danger ms-1 small-badge">NEW!</span>&nbsp;&nbsp;&nbsp;&nbsp;</li>
+        <li class="nav-item"><a class="nav-link active" href="index.html">Addons</a>&nbsp;&nbsp;&nbsp;&nbsp;</li>
+        <li class="nav-item"><a class="nav-link" aria-current="page" href="servers.html">Servers</a>&nbsp;&nbsp;&nbsp;&nbsp;</li>
       </ul>
 
       <ul class="navbar-nav ms-auto d-flex flex-row align-items-center">
@@ -92,6 +92,7 @@ select.theme-select option { color:#000; background:#fff; }
           <th>Last Update</th>
           <th>Latest Version</th>
           <th>Download</th>
+          <th>Abilities</th>
         </tr>
       </thead>
       <tbody id="table-body"></tbody>
@@ -102,7 +103,7 @@ select.theme-select option { color:#000; background:#fff; }
 <div class="text-center mt-4 mb-4">
 
 <p>
-  This site is not owned or operated by ProjectKorra.<br>If you would like to see something added or removed, open a PR or issue on <a href="https://github.com/CozmycDev/PK-Addons">the repo</a>.<br>Legend: <i class="fas fa-question-circle"></i>=Unknown, <i class="fa-solid fa-x"></i>=Dead Link<br>Last Updated: Sep 1, 2025
+  This site is not owned or operated by ProjectKorra.<br>If you would like to see something added or removed, open a PR or issue on <a href="https://github.com/CozmycDev/PK-Addons">the repo</a>.<br>Legend: <i class="fas fa-question-circle"></i>=Unknown, <i class="fa-solid fa-x"></i>=Dead Link<br>Last Updated: Dec 25, 2026
 </p>
 
 </div>
@@ -174,8 +175,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
   fetchAndMergeData().then(data=>{
     const tableBody = document.getElementById("table-body");
-    const newCutoff = moment("2025-01-04", "YYYY-MM-DD");
-
     data.forEach(entry=>{
       const normalizedDate = normalizeDate(entry.last_update);
       const sourceLink = entry.source_url
@@ -186,7 +185,7 @@ document.addEventListener('DOMContentLoaded', function() {
             : '<i class="fa-solid fa-x"></i>')
         : '<i class="fas fa-question-circle"></i>';
 
-      const isNew = normalizedDate && moment(normalizedDate).isAfter(newCutoff);
+      const isNew = normalizedDate && moment(normalizedDate).year() === 2026;
       const nameCell = entry.name || '<i class="fas fa-question-circle"></i>';
       const nameWithBadge = isNew
         ? `${nameCell} <span class="badge bg-danger ms-1 small-badge">NEW!</span>`
@@ -200,11 +199,20 @@ document.addEventListener('DOMContentLoaded', function() {
         <td>${normalizedDate||'<i class="fas fa-question-circle"></i>'}</td>
         <td>${entry.latest_version||'<i class="fas fa-question-circle"></i>'}</td>
         <td>${sourceLink}</td>`;
+      const abilitiesCell = document.createElement("td");
+      abilitiesCell.textContent = Array.isArray(entry.abilities) ? entry.abilities.join(" ") : "";
+      row.appendChild(abilitiesCell);
       tableBody.appendChild(row);
     });
 
     $.fn.dataTable.moment('YYYY-MM-DD');
-    $('#table').DataTable({ "order": [[3,'desc']], "columnDefs":[{"targets":3,"type":"date"}] });
+    $('#table').DataTable({
+      "order": [[3,'desc']],
+      "columnDefs": [
+        {"targets":3,"type":"date"},
+        {"targets":6,"visible":false,"searchable":true}
+      ]
+    });
   });
 });
 </script>
